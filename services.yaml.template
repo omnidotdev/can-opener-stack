@@ -1,0 +1,18 @@
+# Can-Opener Services Configuration
+# Copy to services.yaml and customize
+#
+# Format:
+#   services:
+#     - name:
+#         repo: repository URL (required)
+#         path: local path (optional, defaults to services/name)
+#         metarepo: true if this is a metarepo with services/ subdirectory
+
+services:
+  # Core CLI
+  - can-opener:
+      repo: git@github.com:omnidotdev/can-opener#master
+
+  # Website
+  - can-opener-site:
+      repo: git@github.com:omnidotdev/can-opener-site#master
