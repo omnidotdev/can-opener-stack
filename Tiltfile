@@ -1,4 +1,4 @@
-# Can-Opener Development Orchestration
+# Can Opener Development Orchestration
 #
 # Usage:
 #   tilt up    - Start all services

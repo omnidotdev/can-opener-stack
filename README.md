@@ -1,6 +1,6 @@
-# Can-Opener Stack
+# Can Opener Stack
 
-Metarepo for [Can-Opener](https://can-opener.omni.dev) — pop the lid on closed source.
+Metarepo for [Can Opener](https://canopener.omni.dev): rebuild the tools you use as software you own.
 
 ## Services
 
